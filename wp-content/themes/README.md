@@ -23,3 +23,12 @@ el volumen nombrado `wordpress_multisite_data`, no en el repo.
 Después, en `wp-admin` → **Apariencia → Temas** dentro del subsitio del
 cliente correspondiente, activa el tema que le toca (ver README.md raíz,
 paso 8).
+
+## Temas actuales
+
+- `dereporteros-bento-claro`, `dereporteros-nocturno-directo` — propuestas para De Reporteros.
+- `dixie-clasica`, `dixie-conservadora`, `dixie-moderna` — 3 propuestas para
+  La Noticia en Tacones (de menor a mayor alcance). Al activarlos crean las 8
+  categorías del periódico si no existen (`inc/setup.php`). Etiquetas que
+  usan: `portada`, `ultima-hora`, `nota-del-dia`, `publicidad1`, `publicidad2`
+  (Clásica solo `portada`). La Moderna se configura en Personalizar → Portada.
