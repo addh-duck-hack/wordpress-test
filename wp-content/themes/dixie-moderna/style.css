@@ -106,7 +106,9 @@ a.pill:hover{background:var(--pink-hi);}
 .tile-body{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;padding:24px;}
 .tile-hero{grid-row:1 / span 3;min-height:560px;}
 .tile-hero .tile-body{padding:36px;}
-.tile-hero h1{font-size:48px;margin:14px 0 10px;max-width:820px;}
+.tile-body > .pill{align-self:flex-start;}
+.tile-hero .pill{position:absolute;top:28px;left:36px;box-shadow:0 4px 14px rgba(0,0,0,.35);}
+.tile-hero h1{font-size:48px;margin:0 0 10px;max-width:820px;}
 .tile-hero .dek{font-size:17px;color:#ddd6da;max-width:640px;margin:0 0 12px;}
 .tile-side{min-height:190px;}
 .tile-side h3{font-size:21px;margin-bottom:6px;}
@@ -317,6 +319,7 @@ a.pill:hover{background:var(--pink-hi);}
   .ticker-marquee-wrap,.ticker-cat{display:none;}
   .ticker-title{max-width:none;}
   .tile-hero .tile-body,.nota-dia-content{padding:24px;}
+  .tile-hero .pill{top:20px;left:24px;}
   .manifesto-text{font-size:30px;}
   .nota-dia-card{min-height:480px;}
   .nota-dia-scrim{background:linear-gradient(180deg,rgba(14,14,16,.1) 0%,rgba(14,14,16,.95) 65%);}
